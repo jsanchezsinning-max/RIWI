@@ -1,0 +1,20 @@
+FUNCIONALIDAD: 
+
+Linea 1: creo una variable la cual va almacenar el piso donde se encuentra el usuario
+Linea 3: Hay un while que se va a ejecutar indefinidamente hasta que la escalera que llegue al piso 1
+linea 4: Hay un print que envia un mensaje al usuario de que la escalera esta bajando un piso e imprime el piso hacia el que se dirige
+linea 5: a la variable piso_actual se le resta 1, que indica el nuevo piso en el que se encuentra, es decir toma un nuevo valor
+linea 6: envia un mensaje informando el piso actual
+linea 8: Mensaje final que indica cuando la escalera llego al piso 1
+
+Describe:
+a. ¿Cómo sabe la escalera cuándo detenerse?: 
+Porque hay un ciclo while que al llegar a uno va a detener el codigo, en este caso es al piso 1
+
+
+b. ¿Cómo logra repetir el proceso sin equivocarse?: 
+Porque la logica no cambia, solo ejecuta el mismo paso hasta llegar al piso uno
+
+c. ¿Por qué no necesita “saber todo desde el inicio”?: 
+Porque no necesita calcular todo el recorrido, solo necesita saber cual es el suguiente paso, 
+el cual es bajar un piso a la vez hasta llegar al piso 1
